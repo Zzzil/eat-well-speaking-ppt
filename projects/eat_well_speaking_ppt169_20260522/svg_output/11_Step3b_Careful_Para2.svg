@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 11 — Step 3b Careful Para 2（v6: 大图 + 表格结构 + 流程） -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学目标</text>
+  <text x="860.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学过程</text>
+  <rect x="810.0" y="76" width="100" height="4" fill="#FFC84D"/>
+  <text x="1080.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学评价</text>
+
+  <!-- 页头 -->
+  <rect x="60" y="115" width="80" height="36" rx="6" ry="6" fill="#29A8A0"/>
+  <text x="100" y="139" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">STEP 3b</text>
+  <text x="160" y="143" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">精读 Para 2  ·  Careful reading</text>
+
+  <!-- ===== 主活动 banner ===== -->
+  <rect x="60" y="180" width="1160" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <text x="640" y="219" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">填表梳理  ·  背诵目标句</text>
+
+  <!-- ===== 左：2 张课件实拍 ===== -->
+  <rect x="60" y="270" width="540" height="170" fill="#FCE9C9" stroke="#29A8A0" stroke-width="2"/>
+  <image href="../images/image_006.png" x="65" y="275" width="530" height="160"/>
+
+  <rect x="60" y="455" width="540" height="170" fill="#FCE9C9" stroke="#29A8A0" stroke-width="2"/>
+  <image href="../images/image_007.png" x="65" y="460" width="530" height="160"/>
+
+  <!-- ===== 右：四列表格结构图（核心：result-reason-advice） ===== -->
+  <text x="640" y="295" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#A8331C">语篇结构 · 4 维拆解</text>
+  <line x1="640" y1="306" x2="800" y2="306" stroke="#29A8A0" stroke-width="3"/>
+
+  <!-- 表格头 -->
+  <rect x="640" y="320" width="140" height="48" rx="6" ry="6" fill="#29A8A0"/>
+  <text x="710" y="350" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Habit</text>
+  <text x="710" y="368" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#FCE9C9" text-anchor="middle">不良习惯</text>
+
+  <rect x="785" y="320" width="140" height="48" rx="6" ry="6" fill="#29A8A0"/>
+  <text x="855" y="350" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Result</text>
+  <text x="855" y="368" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#FCE9C9" text-anchor="middle">后果</text>
+
+  <rect x="930" y="320" width="140" height="48" rx="6" ry="6" fill="#29A8A0"/>
+  <text x="1000" y="350" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Reason</text>
+  <text x="1000" y="368" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#FCE9C9" text-anchor="middle">原因</text>
+
+  <rect x="1075" y="320" width="140" height="48" rx="6" ry="6" fill="#29A8A0"/>
+  <text x="1145" y="350" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Advice</text>
+  <text x="1145" y="368" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#FCE9C9" text-anchor="middle">建议</text>
+
+  <!-- 内容行 -->
+  <rect x="640" y="375" width="140" height="55" rx="6" ry="6" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="710" y="408" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="bold" fill="#A8331C" text-anchor="middle">不吃早餐</text>
+
+  <rect x="785" y="375" width="140" height="55" rx="6" ry="6" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="855" y="400" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#A8331C" text-anchor="middle">注意力</text>
+  <text x="855" y="420" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#A8331C" text-anchor="middle">不集中</text>
+
+  <rect x="930" y="375" width="140" height="55" rx="6" ry="6" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="1000" y="400" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#A8331C" text-anchor="middle">缺乏</text>
+  <text x="1000" y="420" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#A8331C" text-anchor="middle">能量</text>
+
+  <rect x="1075" y="375" width="140" height="55" rx="6" ry="6" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="1145" y="400" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#A8331C" text-anchor="middle">早起</text>
+  <text x="1145" y="420" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#A8331C" text-anchor="middle">早餐</text>
+
+  <!-- 流程箭头：填表 → 背诵 -->
+  <text x="640" y="475" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#A8331C">学习路径</text>
+  <line x1="640" y1="486" x2="800" y2="486" stroke="#29A8A0" stroke-width="3"/>
+
+  <rect x="640" y="500" width="170" height="50" rx="25" ry="25" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="725" y="530" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#A8331C" text-anchor="middle">① 精读理解</text>
+
+  <polygon points="820,525 840,515 840,535" fill="#29A8A0"/>
+
+  <rect x="850" y="500" width="170" height="50" rx="25" ry="25" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="935" y="530" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#A8331C" text-anchor="middle">② 表格梳理</text>
+
+  <polygon points="1030,525 1050,515 1050,535" fill="#29A8A0"/>
+
+  <rect x="1060" y="500" width="160" height="50" rx="25" ry="25" fill="#29A8A0"/>
+  <text x="1140" y="530" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">③ 背诵内化</text>
+
+  <text x="930" y="585" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="16" font-weight="bold" fill="#A8331C" text-anchor="middle">迁移方法 · 适用 Para 3 / 4</text>
+
+
+  <!-- ===== 底部 design intent banner ===== -->
+  <rect x="60" y="610" width="1160" height="48" rx="14" ry="14" fill="#A8331C"/>
+  <circle cx="100" cy="634" r="18" fill="#FFC84D"/>
+  <use data-icon="tabler-filled/bulb" x="84" y="618" width="32" height="32" fill="#A8331C"/>
+  <text x="640" y="641" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">表格为工具  ·  抓住语篇骨架  ·  信息提取走向语言内化</text>
+
+</svg>

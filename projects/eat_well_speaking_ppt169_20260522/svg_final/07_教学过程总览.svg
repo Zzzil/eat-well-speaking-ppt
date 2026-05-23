@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 07 — 教学过程 · 总览 -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" fill="#E89B8E" text-anchor="middle">教学目标</text>
+  <text x="860.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学过程</text>
+  <rect x="810.0" y="76" width="100" height="4" fill="#FFC84D"/>
+  <text x="1080.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" fill="#E89B8E" text-anchor="middle">教学评价</text>
+
+  <text x="60" y="143" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">教学过程</text>
+  <rect x="900" y="115" width="320" height="36" rx="18" ry="18" fill="#FCE9C9" stroke="#FFC84D" stroke-width="1.5"/>
+  <text x="918" y="139" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="bold" fill="#A8331C">▸ 总时长 40 分钟</text>
+
+  <!-- 左：流程总览图 -->
+  <rect x="63" y="183" width="580" height="430" rx="12" fill="rgba(0,0,0,0.06)"/>
+  <rect x="60" y="180" width="580" height="430" rx="12" fill="#FFFFFF"/>
+  <rect x="60" y="180" width="580" height="52" rx="12" fill="#FFC84D"/>
+  <rect x="60" y="212" width="580" height="20" fill="#FFC84D"/>
+  <image href="../images/image_004.png" x="66" y="238" width="568" height="366"/>
+  <rect x="76" y="192" width="120" height="28" rx="14" fill="rgba(255,255,255,0.25)"/>
+  <text x="136" y="211" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">教学流程总览</text>
+  <rect x="60" y="180" width="580" height="430" rx="12" fill="none" stroke="#FFC84D" stroke-width="2"/>
+
+  <!-- 右：教学目的 -->
+  <rect x="663" y="183" width="550" height="430" rx="12" fill="rgba(0,0,0,0.04)"/>
+  <defs>
+    <linearGradient id="bg07" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8E6"/>
+      <stop offset="100%" stop-color="#FFFDF5"/>
+    </linearGradient>
+  </defs>
+  <rect x="660" y="180" width="560" height="430" rx="12" fill="url(#bg07)"/>
+  <rect x="660" y="180" width="5" height="430" fill="#FFC84D" rx="2"/>
+
+  <text x="680" y="320" font-family="Georgia, serif" font-size="140" fill="#FFC84D" opacity="0.06">"</text>
+
+  <text x="690" y="230" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="28" font-weight="bold" fill="#A8331C">教学目的</text>
+  <rect x="690" y="244" width="50" height="4" rx="2" fill="#FFC84D"/>
+
+  <text x="695" y="295" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#333333">以「招募健康小助手」为大任务驱动，</text>
+  <text x="695" y="335" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#333333">通过 L1 → L2 → L3 三个层级递进，</text>
+  <text x="695" y="375" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#333333">引导学生从阅读输入走向语言输出。</text>
+  <text x="695" y="415" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#333333">五个步骤层层递进：激活知识 → 预测</text>
+  <text x="695" y="455" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#333333">文本 → 理解细节 → 内化表达 → 迁移</text>
+  <text x="695" y="495" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#333333">创新，实现学思结合、用创为本的教学</text>
+  <text x="695" y="535" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#333333">理念，最终达成核心素养培养目标，</text>
+  <text x="695" y="575" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#333333">完成育人闭环。</text>
+
+</svg>

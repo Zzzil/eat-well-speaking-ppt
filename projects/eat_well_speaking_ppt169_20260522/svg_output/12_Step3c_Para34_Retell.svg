@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 12 — Step 3c Para 3 & 4 + Retell（v6: 3 步流程 + 句型支架） -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学目标</text>
+  <text x="860.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学过程</text>
+  <rect x="810.0" y="76" width="100" height="4" fill="#FFC84D"/>
+  <text x="1080.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学评价</text>
+
+  <!-- 页头 -->
+  <rect x="60" y="115" width="80" height="36" rx="6" ry="6" fill="#29A8A0"/>
+  <text x="100" y="139" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">STEP 3c</text>
+  <text x="160" y="143" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">精读 Para 3 &amp; 4  ·  分组复述</text>
+
+  <!-- ===== 主活动 banner ===== -->
+  <rect x="60" y="180" width="1160" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <text x="640" y="219" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">迁移 Para 2 方法  ·  填表 → 复述 → 问答</text>
+
+  <!-- ===== L1：3 步流程（横向） + 课件实拍 ===== -->
+
+  <!-- Step 1：填表 -->
+  <rect x="60" y="270" width="380" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <circle cx="93" cy="300" r="20" fill="#FFFFFF"/>
+  <text x="93" y="307" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#29A8A0" text-anchor="middle">1</text>
+  <text x="245" y="308" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Para 3-4 填表</text>
+
+  <polygon points="455,300 475,290 475,310" fill="#A8331C"/>
+
+  <!-- Step 2：复述 -->
+  <rect x="485" y="270" width="320" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <circle cx="518" cy="300" r="20" fill="#FFFFFF"/>
+  <text x="518" y="307" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#29A8A0" text-anchor="middle">2</text>
+  <text x="650" y="308" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">分组复述</text>
+
+  <polygon points="820,300 840,290 840,310" fill="#A8331C"/>
+
+  <!-- Step 3：问答 -->
+  <rect x="850" y="270" width="370" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <circle cx="883" cy="300" r="20" fill="#FFFFFF"/>
+  <text x="883" y="307" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#29A8A0" text-anchor="middle">3</text>
+  <text x="1035" y="308" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Q &amp; A 深化</text>
+
+  <!-- 3 张图（与流程节点对齐） -->
+  <line x1="250" y1="330" x2="250" y2="360" stroke="#29A8A0" stroke-width="2" opacity="0.5"/>
+  <line x1="645" y1="330" x2="645" y2="360" stroke="#29A8A0" stroke-width="2" opacity="0.5"/>
+  <line x1="1035" y1="330" x2="1035" y2="360" stroke="#29A8A0" stroke-width="2" opacity="0.5"/>
+
+  <rect x="60" y="360" width="380" height="170" fill="#FCE9C9" stroke="#29A8A0" stroke-width="2"/>
+  <image href="../images/image_008.png" x="65" y="365" width="370" height="160"/>
+
+  <rect x="485" y="360" width="320" height="170" fill="#FCE9C9" stroke="#29A8A0" stroke-width="2"/>
+  <image href="../images/image_009.png" x="490" y="365" width="310" height="160"/>
+
+  <rect x="850" y="360" width="370" height="170" fill="#FCE9C9" stroke="#29A8A0" stroke-width="2"/>
+  <image href="../images/image_010.png" x="855" y="365" width="360" height="160"/>
+
+  <!-- ===== L2：句型支架（突出重点）===== -->
+  <rect x="60" y="545" width="1160" height="50" rx="10" ry="10" fill="#FCE9C9" stroke="#29A8A0" stroke-width="2"/>
+  <rect x="60" y="545" width="120" height="50" rx="10" ry="10" fill="#29A8A0"/>
+  <text x="120" y="568" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">句型支架</text>
+  <text x="120" y="586" font-family="Georgia, serif" font-size="11" fill="#FCE9C9" text-anchor="middle">FRAMES</text>
+
+  <text x="200" y="569" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#A8331C">Some people…You may…Because…</text>
+  <text x="200" y="588" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#A8331C">If you…You will…  Because…</text>
+
+
+  <!-- ===== 底部 design intent banner ===== -->
+  <rect x="60" y="610" width="1160" height="48" rx="14" ry="14" fill="#A8331C"/>
+  <circle cx="100" cy="634" r="18" fill="#FFC84D"/>
+  <use data-icon="tabler-filled/bulb" x="84" y="618" width="32" height="32" fill="#A8331C"/>
+  <text x="640" y="641" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">自主阅读  ·  支架降难度  ·  信息内化为口头输出</text>
+
+</svg>

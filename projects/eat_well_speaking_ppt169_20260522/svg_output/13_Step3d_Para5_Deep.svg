@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 13 — Step 3d Para 5 + Deep thinking（v6: 2 步流程 + 谚语高亮） -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学目标</text>
+  <text x="860.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学过程</text>
+  <rect x="810.0" y="76" width="100" height="4" fill="#FFC84D"/>
+  <text x="1080.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学评价</text>
+
+  <!-- 页头 -->
+  <rect x="60" y="115" width="80" height="36" rx="6" ry="6" fill="#29A8A0"/>
+  <text x="100" y="139" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">STEP 3d</text>
+  <text x="160" y="143" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">Para 5  ·  深层思考</text>
+
+  <!-- ===== 主活动 banner ===== -->
+  <rect x="60" y="180" width="1160" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <text x="640" y="219" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">it 指代题  ·  整合首尾段  ·  深层思考</text>
+
+  <!-- ===== 2 步流程节点 ===== -->
+  <rect x="60" y="270" width="580" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <circle cx="93" cy="300" r="20" fill="#FFFFFF"/>
+  <text x="93" y="307" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#29A8A0" text-anchor="middle">1</text>
+  <text x="350" y="308" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Para 5 精读  ·  整合首尾</text>
+
+  <polygon points="655,300 675,290 675,310" fill="#A8331C"/>
+
+  <rect x="685" y="270" width="535" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <circle cx="718" cy="300" r="20" fill="#FFFFFF"/>
+  <text x="718" y="307" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#29A8A0" text-anchor="middle">2</text>
+  <text x="950" y="308" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">深层思考  ·  How can we eat well?</text>
+
+  <!-- ===== 2 张图 ===== -->
+  <line x1="350" y1="330" x2="350" y2="360" stroke="#29A8A0" stroke-width="2" opacity="0.5"/>
+  <line x1="950" y1="330" x2="950" y2="360" stroke="#29A8A0" stroke-width="2" opacity="0.5"/>
+
+  <rect x="60" y="360" width="580" height="180" fill="#FCE9C9" stroke="#29A8A0" stroke-width="2"/>
+  <image href="../images/image_011.png" x="65" y="365" width="570" height="170"/>
+
+  <rect x="685" y="360" width="535" height="180" fill="#FCE9C9" stroke="#29A8A0" stroke-width="2"/>
+  <image href="../images/image_012.png" x="690" y="365" width="525" height="170"/>
+
+
+  <!-- ===== 谚语高亮 banner ===== -->
+  <rect x="60" y="555" width="1160" height="50" rx="25" ry="25" fill="#A8331C"/>
+  <rect x="60" y="555" width="1160" height="50" rx="25" ry="25" fill="none" stroke="#FFC84D" stroke-width="2.5" opacity="0.7"/>
+  <circle cx="100" cy="580" r="18" fill="#FFC84D"/>
+  <use data-icon="tabler-filled/heart" x="84" y="564" width="32" height="32" fill="#A8331C"/>
+  <text x="640" y="588" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="bold" fill="#FFC84D" text-anchor="middle">"You are what you eat."</text>
+
+
+  <!-- ===== 底部 design intent banner ===== -->
+  <rect x="60" y="620" width="1160" height="42" rx="14" ry="14" fill="#FCE9C9"/>
+  <text x="640" y="647" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#A8331C" text-anchor="middle">中考衔接  ·  文化意识  ·  反思习惯  ·  输入到内化</text>
+
+</svg>

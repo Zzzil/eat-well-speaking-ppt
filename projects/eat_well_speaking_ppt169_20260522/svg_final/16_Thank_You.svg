@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 16 — Thank You -->
+
+  <!-- 全幅 navy 背景 -->
+  <rect x="0" y="0" width="1280" height="720" fill="#294266"/>
+
+  <!-- 装饰大圆 -->
+  <circle cx="-50" cy="-50" r="240" fill="#E24A33" fill-opacity="0.85"/>
+  <circle cx="1280" cy="640" r="200" fill="#FF8C42" fill-opacity="0.85"/>
+  <circle cx="200" cy="650" r="55" fill="#FFC84D"/>
+  <circle cx="1180" cy="100" r="38" fill="#FFA89E"/>
+
+  <!-- 主标 -->
+  <text x="640" y="320" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="100" font-weight="bold" fill="#FFFFFF" text-anchor="middle">谢  谢</text>
+
+  <!-- 副标 -->
+  <text x="640" y="380" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="26" fill="#FCE9C9" text-anchor="middle">敬请各位评委专家批评指正</text>
+
+  <!-- 装饰黄条 -->
+  <rect x="610" y="410" width="60" height="4" fill="#FFC84D"/>
+
+  <!-- 谚语（保留作为核心金句中文化） -->
+  <text x="640" y="465" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="24" font-style="italic" fill="#FFC84D" text-anchor="middle">人 如 其 食</text>
+  <text x="640" y="495" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" fill="#FCE9C9" text-anchor="middle">饮食塑造身心  ·  健康伴随成长</text>
+
+  <!-- 作者信息 -->
+  <text x="640" y="600" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="23" fill="#FCE9C9" text-anchor="middle">厦门市莲河中学  ·  蔡 燕 慧</text>
+  <text x="640" y="630" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" fill="#FFC84D" text-anchor="middle">人教版七年级下册 · 第四单元 · 第二课时  ·  2026 年 5 月</text>
+</svg>

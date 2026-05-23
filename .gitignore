@@ -1,0 +1,31 @@
+# 构建产物（历史版本太多太大）
+03_输出/_archive/
+03_输出/latest_render_png/
+03_输出/*.pptx
+03_输出/*.html
+
+# 素材原始文件
+00_素材/
+
+# 历史备份
+projects/**/backup/
+projects/**/svg_output_backup*
+
+# 临时截图
+_*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Claude
+.claude/

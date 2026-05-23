@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 05 — PART 03 教学目标 · 核心素养四维（v7: 严格对齐 树状框架） -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学目标</text>
+  <rect x="590" y="76" width="100" height="4" fill="#FFC84D"/>
+  <text x="860" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学过程</text>
+  <text x="1080" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学评价</text>
+
+  <!-- 页头 -->
+  <text x="60" y="128" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">教学目标 · 核心素养四维</text>
+
+  <!-- ============================================================
+       严格对齐网格：
+       L0 根 banner: cx=640, cy=180 (y=155-205, h=50)
+       主干: x=640, y=205 → 250
+       母线: y=250, x=140-1140
+       L1 4 维度胶囊（中心 cx 与下方 L2 两卡中点对齐）
+         维 1: cx=200, L2 cx=140 + 260
+         维 2: cx=480, L2 cx=420 + 540
+         维 3: cx=800, L2 cx=740 + 860
+         维 4: cx=1080, L2 cx=1020 + 1140
+       L1 胶囊: 220x60, y=275-335 (cy=305)
+       L1 → L2 分支线: cy=305+30=335 → 350 → 370
+       L2 矩形: 110x80, y=370-450 (cy=410)
+       L3 banner: y=480-580
+  ============================================================ -->
+
+  <!-- ===== L0 根节点 banner ===== -->
+  <rect x="425" y="155" width="430" height="50" rx="25" ry="25" fill="#A8331C"/>
+  <rect x="425" y="155" width="430" height="50" rx="25" ry="25" fill="none" stroke="#FFC84D" stroke-width="2.5" opacity="0.7"/>
+  <text x="640" y="187" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">英语学科核心素养 · 四维目标</text>
+
+  <!-- 主干 + 母线 -->
+  <line x1="640" y1="205" x2="640" y2="250" stroke="#A8331C" stroke-width="3"/>
+  <line x1="200" y1="250" x2="1080" y2="250" stroke="#A8331C" stroke-width="3"/>
+  <!-- 4 条垂直分支（母线 → L1 顶部）-->
+  <line x1="200" y1="250" x2="200" y2="275" stroke="#E24A33" stroke-width="3"/>
+  <line x1="480" y1="250" x2="480" y2="275" stroke="#FF8C42" stroke-width="3"/>
+  <line x1="800" y1="250" x2="800" y2="275" stroke="#FFC84D" stroke-width="3"/>
+  <line x1="1080" y1="250" x2="1080" y2="275" stroke="#29A8A0" stroke-width="3"/>
+
+  <!-- ===== L1 四维度胶囊（cx 居中）===== -->
+  <!-- 维 1 -->
+  <rect x="90" y="275" width="220" height="60" rx="30" ry="30" fill="#E24A33"/>
+  <circle cx="125" cy="305" r="22" fill="#FFFFFF"/>
+  <text x="125" y="313" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#E24A33" text-anchor="middle">01</text>
+  <text x="220" y="313" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">语言能力</text>
+
+  <!-- 维 2 -->
+  <rect x="370" y="275" width="220" height="60" rx="30" ry="30" fill="#FF8C42"/>
+  <circle cx="405" cy="305" r="22" fill="#FFFFFF"/>
+  <text x="405" y="313" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#FF8C42" text-anchor="middle">02</text>
+  <text x="500" y="313" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">思维品质</text>
+
+  <!-- 维 3 -->
+  <rect x="690" y="275" width="220" height="60" rx="30" ry="30" fill="#FFC84D"/>
+  <circle cx="725" cy="305" r="22" fill="#A8331C"/>
+  <text x="725" y="313" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#FFC84D" text-anchor="middle">03</text>
+  <text x="820" y="313" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#A8331C" text-anchor="middle">文化意识</text>
+
+  <!-- 维 4 -->
+  <rect x="970" y="275" width="220" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <circle cx="1005" cy="305" r="22" fill="#FFFFFF"/>
+  <text x="1005" y="313" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#29A8A0" text-anchor="middle">04</text>
+  <text x="1100" y="313" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">学习能力</text>
+
+  <!-- ===== L1 → L2 门形分支线（每维度 2 条）===== -->
+  <!-- 维 1: cx=200，下挂 cx=140 / cx=260 -->
+  <line x1="200" y1="335" x2="200" y2="350" stroke="#E24A33" stroke-width="2"/>
+  <line x1="140" y1="350" x2="260" y2="350" stroke="#E24A33" stroke-width="2"/>
+  <line x1="140" y1="350" x2="140" y2="370" stroke="#E24A33" stroke-width="2"/>
+  <line x1="260" y1="350" x2="260" y2="370" stroke="#E24A33" stroke-width="2"/>
+
+  <!-- 维 2: cx=480，下挂 cx=420 / cx=540 -->
+  <line x1="480" y1="335" x2="480" y2="350" stroke="#FF8C42" stroke-width="2"/>
+  <line x1="420" y1="350" x2="540" y2="350" stroke="#FF8C42" stroke-width="2"/>
+  <line x1="420" y1="350" x2="420" y2="370" stroke="#FF8C42" stroke-width="2"/>
+  <line x1="540" y1="350" x2="540" y2="370" stroke="#FF8C42" stroke-width="2"/>
+
+  <!-- 维 3: cx=800，下挂 cx=740 / cx=860 -->
+  <line x1="800" y1="335" x2="800" y2="350" stroke="#FFC84D" stroke-width="2"/>
+  <line x1="740" y1="350" x2="860" y2="350" stroke="#FFC84D" stroke-width="2"/>
+  <line x1="740" y1="350" x2="740" y2="370" stroke="#FFC84D" stroke-width="2"/>
+  <line x1="860" y1="350" x2="860" y2="370" stroke="#FFC84D" stroke-width="2"/>
+
+  <!-- 维 4: cx=1080，下挂 cx=1020 / cx=1140 -->
+  <line x1="1080" y1="335" x2="1080" y2="350" stroke="#29A8A0" stroke-width="2"/>
+  <line x1="1020" y1="350" x2="1140" y2="350" stroke="#29A8A0" stroke-width="2"/>
+  <line x1="1020" y1="350" x2="1020" y2="370" stroke="#29A8A0" stroke-width="2"/>
+  <line x1="1140" y1="350" x2="1140" y2="370" stroke="#29A8A0" stroke-width="2"/>
+
+  <!-- ===== L2 8 个能力点矩形（cx 居中）110x80 ===== -->
+  <!-- 维 1 -->
+  <rect x="85" y="370" width="110" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#E24A33" stroke-width="2"/>
+  <text x="140" y="402" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">饮食</text>
+  <text x="140" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">词汇</text>
+
+  <rect x="205" y="370" width="110" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#E24A33" stroke-width="2"/>
+  <text x="260" y="402" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">建议</text>
+  <text x="260" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">句型</text>
+
+  <!-- 维 2 -->
+  <rect x="365" y="370" width="110" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#FF8C42" stroke-width="2"/>
+  <text x="420" y="402" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">读前</text>
+  <text x="420" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">预测</text>
+
+  <rect x="485" y="370" width="110" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#FF8C42" stroke-width="2"/>
+  <text x="540" y="402" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">逻辑</text>
+  <text x="540" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">梳理</text>
+
+  <!-- 维 3 -->
+  <rect x="685" y="370" width="110" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#FFC84D" stroke-width="2"/>
+  <text x="740" y="402" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">反思</text>
+  <text x="740" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">习惯</text>
+
+  <rect x="805" y="370" width="110" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#FFC84D" stroke-width="2"/>
+  <text x="860" y="402" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">健康</text>
+  <text x="860" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">观念</text>
+
+  <!--  4 -->
+  <rect x="965" y="370" width="110" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="1020" y="402" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">导图</text>
+  <text x="1020" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">复述</text>
+
+  <rect x="1085" y="370" width="110" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="1140" y="402" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">阅读</text>
+  <text x="1140" y="425" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">信心</text>
+
+
+  <!-- ===== L3 底部「教-学-评一体化」banner ===== -->
+  <rect x="60" y="490" width="1160" height="170" rx="14" ry="14" fill="#FCE9C9"/>
+  <rect x="60" y="490" width="14" height="170" fill="#A8331C"/>
+
+  <text x="640" y="528" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#A8331C" text-anchor="middle">「教-学-评」一体化  ·  四维素养协同发展</text>
+
+  <!-- 4 个评估方式 chip（cx 与 L1 维度对齐） -->
+  <rect x="120" y="555" width="160" height="40" rx="20" ry="20" fill="#E24A33"/>
+  <text x="200" y="582" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">课堂表现</text>
+
+  <rect x="400" y="555" width="160" height="40" rx="20" ry="20" fill="#FF8C42"/>
+  <text x="480" y="582" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">导图质量</text>
+
+  <rect x="720" y="555" width="160" height="40" rx="20" ry="20" fill="#FFC84D"/>
+  <text x="800" y="582" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">情感态度</text>
+
+  <rect x="1000" y="555" width="160" height="40" rx="20" ry="20" fill="#29A8A0"/>
+  <text x="1080" y="582" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">复述完成度</text>
+
+  <text x="640" y="635" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#A8331C" text-anchor="middle">过程性评价  ·  多元主体  ·  精准反馈</text>
+
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 15 — PART 05 教学评价 + 板书设计（v5: 大留白 · 去冗余） -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学目标</text>
+  <text x="860.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学过程</text>
+  <text x="1080.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学评价</text>
+  <rect x="1030.0" y="76" width="100" height="4" fill="#FFC84D"/>
+
+  <!-- 页头 -->
+  <text x="60" y="128" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">教学评价 · 板书设计</text>
+
+  <!-- ============================================================ -->
+  <!-- 左半：教学评价 - 简洁三圆环                                      -->
+  <!-- ============================================================ -->
+  <rect x="60" y="140" width="505" height="513" rx="14" ry="14" fill="#FFFFFF"/>
+  <rect x="60" y="140" width="14" height="513" fill="#E24A33"/>
+  <text x="92" y="208" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="26" font-weight="bold" fill="#A8331C">「教-学-评」一体化</text>
+  <line x1="92" y1="225" x2="280" y2="225" stroke="#FFC84D" stroke-width="3"/>
+
+  <!-- ====== 三圆环时间线 cy=350 ====== -->
+  <line x1="200" y1="350" x2="263" y2="350" stroke="#FFC84D" stroke-width="3" stroke-dasharray="6,4"/>
+  <line x1="367" y1="350" x2="430" y2="350" stroke="#FFC84D" stroke-width="3" stroke-dasharray="6,4"/>
+  <polygon points="265,350 251,343 251,357" fill="#FFC84D"/>
+  <polygon points="432,350 418,343 418,357" fill="#FFC84D"/>
+
+
+
+  <!-- 圆环 1 课前 -->
+  <circle cx="148" cy="350" r="52" fill="#E24A33"/>
+  <circle cx="148" cy="350" r="44" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+  <circle cx="141" cy="343" r="11" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <line x1="149" y1="351" x2="158" y2="360" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="148" y="383" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">课前</text>
+
+  <text x="148" y="445" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#A8331C" text-anchor="middle">诊断学情</text>
+  <text x="148" y="475" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#777777" text-anchor="middle">预习导学案</text>
+
+  <!-- 圆环 2 课中 -->
+  <circle cx="315" cy="350" r="52" fill="#FF8C42"/>
+  <circle cx="315" cy="350" r="44" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+  <path d="M 311,333 L 321,333 L 315,347 L 323,347 L 309,367 L 315,353 L 307,353 Z" fill="#FFFFFF"/>
+  <text x="315" y="383" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">课中</text>
+
+  <text x="315" y="445" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#A8331C" text-anchor="middle">实时反馈</text>
+  <text x="315" y="475" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#777777" text-anchor="middle">课堂参与</text>
+
+  <!-- 圆环 3 课后 -->
+  <circle cx="482" cy="350" r="52" fill="#29A8A0"/>
+  <circle cx="482" cy="350" r="44" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+  <polygon points="482,332 486,343 498,343 488,350 492,361 482,354 472,361 476,350 466,343 478,343" fill="#FFFFFF"/>
+  <text x="482" y="383" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">课后</text>
+
+  <text x="482" y="445" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#A8331C" text-anchor="middle">展示评价</text>
+  <text x="482" y="475" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#777777" text-anchor="middle">分层作业</text>
+
+  <!-- 闭环箭头（精细化） -->
+  <path d="M 482,402 Q 487,540 315,553 Q 148,540 148,402"
+        fill="none" stroke="#A8331C" stroke-width="2.5" stroke-dasharray="6,5" opacity="0.4"/>
+  <polygon points="148,402 141,417 155,417" fill="#A8331C" opacity="0.4"/>
+
+  <!-- 底部 banner -->
+  <rect x="92" y="585" width="441" height="48" rx="14" ry="14" fill="#FCE9C9"/>
+  <text x="312" y="615" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="18" font-weight="bold" fill="#A8331C" text-anchor="middle">指向核心素养 · 评价闭环</text>
+
+
+  <!-- ============================================================ -->
+  <!-- 右半：板书设计 · 汉堡（保留原样式）                              -->
+  <!-- ============================================================ -->
+  <rect x="595" y="140" width="625" height="513" rx="14" ry="14" fill="#FFFFFF"/>
+  <rect x="595" y="140" width="14" height="513" fill="#FFC84D"/>
+  <text x="627" y="208" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="26" font-weight="bold" fill="#A8331C">汉堡分层 · what · why · how</text>
+  <line x1="627" y1="225" x2="900" y2="225" stroke="#FFC84D" stroke-width="3"/>
+
+  <!-- 顶面包 y=245-345 -->
+  <path d="M 635,345 Q 635,245 910,245 Q 1185,245 1185,345 Z"
+        fill="#E89A4A" stroke="#3D1F0A" stroke-width="3.5"/>
+  <path d="M 685,310 Q 720,267 820,257"
+        fill="none" stroke="#FFF8E0" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <ellipse cx="700" cy="302" rx="9" ry="6" fill="#FFFFFF" stroke="#3D1F0A" stroke-width="2" transform="rotate(-25 700 302)"/>
+  <ellipse cx="800" cy="267" rx="9" ry="6" fill="#FFFFFF" stroke="#3D1F0A" stroke-width="2" transform="rotate(-12 800 267)"/>
+  <ellipse cx="1020" cy="267" rx="9" ry="6" fill="#FFFFFF" stroke="#3D1F0A" stroke-width="2" transform="rotate(12 1020 267)"/>
+  <ellipse cx="1120" cy="302" rx="9" ry="6" fill="#FFFFFF" stroke="#3D1F0A" stroke-width="2" transform="rotate(25 1120 302)"/>
+  <text x="910" y="325" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="28" font-weight="bold" fill="#3D1F0A" text-anchor="middle">What · 文本内容</text>
+
+  <!-- 生菜 1 -->
+  <rect x="620" y="345" width="580" height="18" fill="#7CB342" stroke="#2E5D1A" stroke-width="2.5"/>
+
+  <!-- 番茄片 -->
+  <ellipse cx="910" cy="375" rx="270" ry="8" fill="#E24A33" stroke="#3D1F0A" stroke-width="2.5"/>
+  <ellipse cx="910" cy="374" rx="265" ry="4" fill="#FF6B5A" opacity="0.55"/>
+
+  <!-- 芝士 -->
+  <rect x="628" y="386" width="564" height="15" fill="#FFD93D" stroke="#3D1F0A" stroke-width="2.5"/>
+  <path d="M 680,394 L 800,393 L 920,394 L 1040,393 L 1140,394" fill="none" stroke="#FFEFA0" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- 肉饼 y=403-555 -->
+  <rect x="628" y="403" width="564" height="152" rx="14" ry="14" fill="#6B3410" stroke="#3D1F0A" stroke-width="3"/>
+  <ellipse cx="665" cy="430" rx="8" ry="3" fill="#3D1F0A" opacity="0.4"/>
+  <ellipse cx="710" cy="478" rx="7" ry="2.8" fill="#3D1F0A" opacity="0.4"/>
+  <ellipse cx="675" cy="528" rx="8" ry="3" fill="#3D1F0A" opacity="0.4"/>
+  <ellipse cx="1155" cy="430" rx="8" ry="3" fill="#3D1F0A" opacity="0.4"/>
+  <ellipse cx="1110" cy="478" rx="7" ry="2.8" fill="#3D1F0A" opacity="0.4"/>
+  <ellipse cx="1155" cy="528" rx="8" ry="3" fill="#3D1F0A" opacity="0.4"/>
+  <text x="910" y="450" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#FFC84D" text-anchor="middle">Why · 育人价值</text>
+  <line x1="780" y1="463" x2="1040" y2="463" stroke="#FFC84D" stroke-width="2" opacity="0.7"/>
+  <text x="910" y="500" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle">树立科学饮食观念</text>
+  <text x="910" y="535" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFC84D" text-anchor="middle">落实「健康第一」育人理念</text>
+
+  <!-- 生菜 2 -->
+  <rect x="620" y="555" width="580" height="18" fill="#9CCC65" stroke="#2E5D1A" stroke-width="2.5"/>
+
+  <!-- 底面包 y=573-643 -->
+  <path d="M 635,573 Q 635,643 910,643 Q 1185,643 1185,573 Z" fill="#E89A4A" stroke="#3D1F0A" stroke-width="3.5"/>
+  <path d="M 720,623 Q 820,633 910,631" fill="none" stroke="#FFE0B0" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <text x="910" y="608" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#3D1F0A" text-anchor="middle">How · 总—分—总</text>
+  <text x="910" y="633" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#3D1F0A" text-anchor="middle">学习理解 → 应用实践 → 迁移创新</text>
+
+  <!-- 页脚 -->
+
+
+</svg>

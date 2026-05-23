@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 05 — PART 03 教学目标 · 核心素养四维（v9: 等高布局 + 统一 3 bullet） -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学目标</text>
+  <rect x="590" y="76" width="100" height="4" fill="#FFC84D"/>
+  <text x="860" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学过程</text>
+  <text x="1080" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学评价</text>
+
+  <!-- 页头 -->
+  <text x="60" y="128" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">教学目标  ·  核心素养四维</text>
+  <rect x="900" y="103" width="320" height="36" rx="18" ry="18" fill="#FCE9C9" stroke="#A8331C" stroke-width="1.5"/>
+  <text x="918" y="127" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#A8331C">▸ 课标 · 核心素养  ·  四维协同</text>
+
+  <!-- ============================================================
+       2x2 等高网格：240 × 565（左右 gap 30, 上下 gap 20）
+       row1 y=160-400  row2 y=420-660
+       col1 x=60-625   col2 x=655-1220
+  ============================================================ -->
+
+  <!-- ===== 维 1: 语言能力 (左上) ===== -->
+  <rect x="60" y="160" width="565" height="240" rx="14" ry="14" fill="#FFFFFF" stroke="#E24A33" stroke-width="2.5"/>
+  <rect x="60" y="160" width="565" height="50" rx="14" ry="14" fill="#E24A33"/>
+  <rect x="60" y="195" width="565" height="15" fill="#E24A33"/>
+  <circle cx="100" cy="185" r="20" fill="#FFFFFF"/>
+  <text x="100" y="193" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#E24A33" text-anchor="middle">01</text>
+  <text x="135" y="178" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="bold" fill="#FFC84D" letter-spacing="2">维 度 一</text>
+  <text x="135" y="200" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">语言能力</text>
+
+  <circle cx="100" cy="244" r="9" fill="#E24A33"/>
+  <text x="100" y="249" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="120" y="248" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">认读运用饮食类词汇短语</text>
+  <text x="120" y="270" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">习惯 · 快餐 · 改善 · 不吃 · 足够</text>
+
+  <circle cx="100" cy="304" r="9" fill="#E24A33"/>
+  <text x="100" y="309" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="120" y="308" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">提取文本关键信息</text>
+  <text x="120" y="330" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">3 种不良习惯 · 危害 · 改进建议</text>
+
+  <circle cx="100" cy="364" r="9" fill="#E24A33"/>
+  <text x="100" y="369" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="120" y="368" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">朗读并运用建议句型</text>
+  <text x="120" y="390" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">「应该…」「最好…」「试着…」</text>
+
+
+  <!-- ===== 维 2: 思维品质 (右上) ===== -->
+  <rect x="655" y="160" width="565" height="240" rx="14" ry="14" fill="#FFFFFF" stroke="#FF8C42" stroke-width="2.5"/>
+  <rect x="655" y="160" width="565" height="50" rx="14" ry="14" fill="#FF8C42"/>
+  <rect x="655" y="195" width="565" height="15" fill="#FF8C42"/>
+  <circle cx="695" cy="185" r="20" fill="#FFFFFF"/>
+  <text x="695" y="193" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#FF8C42" text-anchor="middle">02</text>
+  <text x="730" y="178" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="bold" fill="#FFC84D" letter-spacing="2">维 度 二</text>
+  <text x="730" y="200" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">思维品质</text>
+
+  <circle cx="695" cy="244" r="9" fill="#FF8C42"/>
+  <text x="695" y="249" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="715" y="248" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">借标题图片预测文本</text>
+  <text x="715" y="270" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">激活背景知识  ·  扫清阅读障碍</text>
+
+  <circle cx="695" cy="304" r="9" fill="#FF8C42"/>
+  <text x="695" y="309" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="715" y="308" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">借表格梳理逻辑链</text>
+  <text x="715" y="330" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">习惯 → 危害 → 原因 → 建议</text>
+
+  <circle cx="695" cy="364" r="9" fill="#FF8C42"/>
+  <text x="695" y="369" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="715" y="368" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">借思维导图深度复述</text>
+  <text x="715" y="390" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">理解谚语 「人如其食」 的双层含义</text>
+
+
+  <!-- ===== 维 3: 文化意识 (左下) ===== -->
+  <rect x="60" y="420" width="565" height="240" rx="14" ry="14" fill="#FFFFFF" stroke="#FFC84D" stroke-width="2.5"/>
+  <rect x="60" y="420" width="565" height="50" rx="14" ry="14" fill="#FFC84D"/>
+  <rect x="60" y="455" width="565" height="15" fill="#FFC84D"/>
+  <circle cx="100" cy="445" r="20" fill="#A8331C"/>
+  <text x="100" y="453" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#FFC84D" text-anchor="middle">03</text>
+  <text x="135" y="438" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="bold" fill="#A8331C" letter-spacing="2">维 度 三</text>
+  <text x="135" y="460" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#A8331C">文化意识</text>
+
+  <circle cx="100" cy="504" r="9" fill="#FFC84D"/>
+  <text x="100" y="509" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#A8331C" text-anchor="middle">1</text>
+  <text x="120" y="508" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">反思自身饮食习惯</text>
+  <text x="120" y="530" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">将课堂所学迁移到真实生活情境</text>
+
+  <circle cx="100" cy="564" r="9" fill="#FFC84D"/>
+  <text x="100" y="569" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#A8331C" text-anchor="middle">2</text>
+  <text x="120" y="568" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">提出 1-2 条饮食改进建议</text>
+  <text x="120" y="590" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">树立科学饮食 · 关爱身体的健康观念</text>
+
+  <circle cx="100" cy="624" r="9" fill="#FFC84D"/>
+  <text x="100" y="629" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#A8331C" text-anchor="middle">3</text>
+  <text x="120" y="628" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">谚语育人  ·  价值观渗透</text>
+  <text x="120" y="650" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-style="italic" fill="#555555">「人如其食」  ·  饮食塑造身心</text>
+
+
+  <!-- ===== 维 4: 学习能力 (右下) ===== -->
+  <rect x="655" y="420" width="565" height="240" rx="14" ry="14" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2.5"/>
+  <rect x="655" y="420" width="565" height="50" rx="14" ry="14" fill="#29A8A0"/>
+  <rect x="655" y="455" width="565" height="15" fill="#29A8A0"/>
+  <circle cx="695" cy="445" r="20" fill="#FFFFFF"/>
+  <text x="695" y="453" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#29A8A0" text-anchor="middle">04</text>
+  <text x="730" y="438" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="12" font-weight="bold" fill="#FFC84D" letter-spacing="2">维 度 四</text>
+  <text x="730" y="460" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">学习能力</text>
+
+  <circle cx="695" cy="504" r="9" fill="#29A8A0"/>
+  <text x="695" y="509" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="715" y="508" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">在师生 / 同伴支持下完成任务</text>
+  <text x="715" y="530" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">支架渐撤  ·  由扶到放</text>
+
+  <circle cx="695" cy="564" r="9" fill="#29A8A0"/>
+  <text x="695" y="569" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="715" y="568" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">运用阅读策略与思维导图</text>
+  <text x="715" y="590" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" fill="#555555">扫读 · 精读 · 复述 · 自我监控</text>
+
+  <circle cx="695" cy="624" r="9" fill="#29A8A0"/>
+  <text x="695" y="629" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="715" y="628" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C">建立英语阅读自信</text>
+  <text x="715" y="650" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="15" font-style="italic" fill="#555555">由扶到放  ·  独立阅读</text>
+
+</svg>

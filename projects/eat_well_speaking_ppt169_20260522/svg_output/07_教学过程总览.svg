@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 07 — PART 04 教学过程 · 整体框架（v7: 严格对齐版） -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学目标</text>
+  <text x="860" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学过程</text>
+  <rect x="810" y="76" width="100" height="4" fill="#FFC84D"/>
+  <text x="1080" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学评价</text>
+
+  <!-- 页头 -->
+  <text x="60" y="128" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">教学过程 · 整体框架</text>
+
+  <!-- ============================================================
+       严格网格：
+       L0 任务情境 banner: x=60-1220, y=160-208 (h=48)
+       主干: x=640, y=208 → 235
+       母线: y=235, x=200-1080
+       L1 4 Step 胶囊（cx 严格对应子环节中心）
+         Step 1: cx=200, 子环节 cx=140/260
+         Step 2: cx=480, 子环节 cx=480
+         Step 3: cx=800, 子环节 cx=720/780/820/880 (压缩)→ cx=730/800/870
+                 改为 3 子环节 cx=730/800/870 中心 cx=800
+         Step 4: cx=1080, 子环节 cx=1020/1080/1140
+       L1 胶囊: 220x60, y=255-315 (cy=285)
+       L1 → L2 分支线: y=315 → 335 → 355
+       L2 矩形: 100x80, y=355-435 (cy=395)
+       L3 banner: y=455-580
+  ============================================================ -->
+
+  <!-- ===== L0 顶部任务情境 banner ===== -->
+  <rect x="280" y="155" width="720" height="50" rx="25" ry="25" fill="#A8331C"/>
+  <rect x="280" y="155" width="720" height="50" rx="25" ry="25" fill="none" stroke="#FFC84D" stroke-width="2.5" opacity="0.7"/>
+  <text x="640" y="187" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">大任务情境  ·  招募「健康小助手」</text>
+
+  <!-- 主干 + 母线 -->
+  <line x1="640" y1="205" x2="640" y2="235" stroke="#A8331C" stroke-width="3"/>
+  <line x1="200" y1="235" x2="1080" y2="235" stroke="#A8331C" stroke-width="3"/>
+  <!-- 4 条垂直分支（母线 → L1 顶部） -->
+  <line x1="200" y1="235" x2="200" y2="255" stroke="#E24A33" stroke-width="3"/>
+  <line x1="480" y1="235" x2="480" y2="255" stroke="#FF8C42" stroke-width="3"/>
+  <line x1="800" y1="235" x2="800" y2="255" stroke="#29A8A0" stroke-width="3"/>
+  <line x1="1080" y1="235" x2="1080" y2="255" stroke="#FFC84D" stroke-width="3"/>
+
+  <!-- ===== L1 四个 Step 胶囊（cx 居中）===== -->
+  <!-- Step 1: cx=200 -->
+  <rect x="90" y="255" width="220" height="60" rx="30" ry="30" fill="#E24A33"/>
+  <circle cx="125" cy="285" r="22" fill="#FFFFFF"/>
+  <text x="125" y="293" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#E24A33" text-anchor="middle">STEP 1</text>
+  <text x="220" y="293" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">导入</text>
+
+  <!-- Step 2: cx=480 -->
+  <rect x="370" y="255" width="220" height="60" rx="30" ry="30" fill="#FF8C42"/>
+  <circle cx="405" cy="285" r="22" fill="#FFFFFF"/>
+  <text x="405" y="293" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#FF8C42" text-anchor="middle">STEP 2</text>
+  <text x="500" y="293" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">读前</text>
+
+  <!-- Step 3: cx=800 -->
+  <rect x="690" y="255" width="220" height="60" rx="30" ry="30" fill="#29A8A0"/>
+  <circle cx="725" cy="285" r="22" fill="#FFFFFF"/>
+  <text x="725" y="293" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#29A8A0" text-anchor="middle">STEP 3</text>
+  <text x="820" y="293" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">读中</text>
+
+  <!-- Step 4: cx=1080 -->
+  <rect x="970" y="255" width="220" height="60" rx="30" ry="30" fill="#FFC84D"/>
+  <circle cx="1005" cy="285" r="22" fill="#A8331C"/>
+  <text x="1005" y="293" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#FFC84D" text-anchor="middle">STEP 4</text>
+  <text x="1100" y="293" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#A8331C" text-anchor="middle">读后</text>
+
+
+  <!-- ===== L1 → L2 门形分支线 ===== -->
+  <!-- Step 1: cx=200，下挂 cx=140/260 -->
+  <line x1="200" y1="315" x2="200" y2="335" stroke="#E24A33" stroke-width="2"/>
+  <line x1="140" y1="335" x2="260" y2="335" stroke="#E24A33" stroke-width="2"/>
+  <line x1="140" y1="335" x2="140" y2="355" stroke="#E24A33" stroke-width="2"/>
+  <line x1="260" y1="335" x2="260" y2="355" stroke="#E24A33" stroke-width="2"/>
+
+  <!-- Step 2: cx=480 单子环节 -->
+  <line x1="480" y1="315" x2="480" y2="355" stroke="#FF8C42" stroke-width="2"/>
+
+  <!-- Step 3: cx=800，下挂 4 子环节 cx=730/780/820/870 → 改为 3 个 cx=720/800/880（保持等距）-->
+  <line x1="800" y1="315" x2="800" y2="335" stroke="#29A8A0" stroke-width="2"/>
+  <line x1="720" y1="335" x2="880" y2="335" stroke="#29A8A0" stroke-width="2"/>
+  <line x1="720" y1="335" x2="720" y2="355" stroke="#29A8A0" stroke-width="2"/>
+  <line x1="800" y1="335" x2="800" y2="355" stroke="#29A8A0" stroke-width="2"/>
+  <line x1="880" y1="335" x2="880" y2="355" stroke="#29A8A0" stroke-width="2"/>
+
+  <!-- Step 4: cx=1080，下挂 cx=1020/1080/1140 -->
+  <line x1="1080" y1="315" x2="1080" y2="335" stroke="#FFC84D" stroke-width="2"/>
+  <line x1="1020" y1="335" x2="1140" y2="335" stroke="#FFC84D" stroke-width="2"/>
+  <line x1="1020" y1="335" x2="1020" y2="355" stroke="#FFC84D" stroke-width="2"/>
+  <line x1="1080" y1="335" x2="1080" y2="355" stroke="#FFC84D" stroke-width="2"/>
+  <line x1="1140" y1="335" x2="1140" y2="355" stroke="#FFC84D" stroke-width="2"/>
+
+
+  <!-- ===== L2 子环节卡（100x80, 严格 cx 对齐分支线下端） ===== -->
+  <!-- Step 1 子: cx=140 / cx=260 -->
+  <rect x="90" y="355" width="100" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#E24A33" stroke-width="2"/>
+  <text x="140" y="390" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">课前</text>
+  <text x="140" y="413" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">预习</text>
+
+  <rect x="210" y="355" width="100" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#E24A33" stroke-width="2"/>
+  <text x="260" y="390" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">招募</text>
+  <text x="260" y="413" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">小助手</text>
+
+  <!-- Step 2 子: cx=480 -->
+  <rect x="430" y="355" width="100" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#FF8C42" stroke-width="2"/>
+  <text x="480" y="390" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">看图</text>
+  <text x="480" y="413" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">预测</text>
+
+  <!-- Step 3 子: cx=720/800/880（3a/3bc/3d 各占一卡） -->
+  <rect x="670" y="355" width="100" height="80" rx="8" ry="8" fill="#29A8A0"/>
+  <text x="720" y="386" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FCE9C9" text-anchor="middle">3a</text>
+  <text x="720" y="412" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">扫读</text>
+
+  <rect x="750" y="355" width="100" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="800" y="386" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#29A8A0" text-anchor="middle">3b · 3c</text>
+  <text x="800" y="412" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">精读</text>
+
+  <rect x="830" y="355" width="100" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#29A8A0" stroke-width="2"/>
+  <text x="880" y="386" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#29A8A0" text-anchor="middle">3d</text>
+  <text x="880" y="412" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">深思</text>
+
+  <!-- Step 4 子: cx=1020/1080/1140 -->
+  <rect x="970" y="355" width="100" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#FFC84D" stroke-width="2"/>
+  <text x="1020" y="390" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">复述</text>
+  <text x="1020" y="413" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">课文</text>
+
+  <rect x="1030" y="355" width="100" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#FFC84D" stroke-width="2"/>
+  <text x="1080" y="390" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">总结</text>
+  <text x="1080" y="413" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">升华</text>
+
+  <rect x="1090" y="355" width="100" height="80" rx="8" ry="8" fill="#FFFFFF" stroke="#FFC84D" stroke-width="2"/>
+  <text x="1140" y="390" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">分层</text>
+  <text x="1140" y="413" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">作业</text>
+
+
+  <!-- ===== L3 底部活动观三阶横轴 ===== -->
+  <text x="640" y="475" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#A8331C" text-anchor="middle">英语学习活动观  ·  三阶递进</text>
+
+  <!-- 三阶横向流程 -->
+  <rect x="80" y="500" width="370" height="80" rx="14" ry="14" fill="#FFFFFF" stroke="#E24A33" stroke-width="3"/>
+  <rect x="80" y="500" width="14" height="80" fill="#E24A33"/>
+  <circle cx="135" cy="540" r="22" fill="#E24A33"/>
+  <text x="135" y="548" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">L1</text>
+  <text x="265" y="535" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#A8331C" text-anchor="middle">学习理解</text>
+  <text x="265" y="562" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#777777" text-anchor="middle">Step 1-2 · 导入预读</text>
+
+  <polygon points="465,540 485,528 485,552" fill="#A8331C"/>
+
+  <rect x="500" y="500" width="280" height="80" rx="14" ry="14" fill="#FFFFFF" stroke="#FF8C42" stroke-width="3"/>
+  <rect x="500" y="500" width="14" height="80" fill="#FF8C42"/>
+  <circle cx="555" cy="540" r="22" fill="#FF8C42"/>
+  <text x="555" y="548" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">L2</text>
+  <text x="640" y="535" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#A8331C" text-anchor="middle">应用实践</text>
+  <text x="640" y="562" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#777777" text-anchor="middle">Step 3 · 读中精读</text>
+
+  <polygon points="795,540 815,528 815,552" fill="#A8331C"/>
+
+  <rect x="830" y="500" width="370" height="80" rx="14" ry="14" fill="#FFFFFF" stroke="#29A8A0" stroke-width="3"/>
+  <rect x="830" y="500" width="14" height="80" fill="#29A8A0"/>
+  <circle cx="885" cy="540" r="22" fill="#29A8A0"/>
+  <text x="885" y="548" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">L3</text>
+  <text x="1015" y="535" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#A8331C" text-anchor="middle">迁移创新</text>
+  <text x="1015" y="562" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" fill="#777777" text-anchor="middle">Step 4 · 读后输出</text>
+
+  <!-- 底部 slogan -->
+  <text x="640" y="625" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="20" font-weight="bold" fill="#A8331C" text-anchor="middle">学思结合  ·  用创为本</text>
+
+</svg>

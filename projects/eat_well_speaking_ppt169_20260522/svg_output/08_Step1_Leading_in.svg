@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <!-- Slide 08 — Step 1 Leading in（v6: 左图 + 右活动流程框架图） -->
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF7E9"/>
+
+  <!-- ===== 顶部导航栏 ===== -->
+  <rect x="0" y="0" width="1280" height="80" fill="#A8331C"/>
+  <rect x="0" y="80" width="1280" height="4" fill="#FFC84D"/>
+  <text x="200.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 01</text>
+  <text x="200.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教材教法</text>
+  <text x="420.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 02</text>
+  <text x="420.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">学情分析</text>
+  <text x="640.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 03</text>
+  <text x="640.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学目标</text>
+  <text x="860.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" text-anchor="middle" letter-spacing="2">PART · 04</text>
+  <text x="860.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFC84D" text-anchor="middle">教学过程</text>
+  <rect x="810.0" y="76" width="100" height="4" fill="#FFC84D"/>
+  <text x="1080.0" y="32" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#E89B8E" text-anchor="middle" letter-spacing="2">PART · 05</text>
+  <text x="1080.0" y="60" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="normal" fill="#E89B8E" text-anchor="middle">教学评价</text>
+
+  <!-- 页头：Step 标号 + 主标 -->
+  <rect x="60" y="115" width="80" height="36" rx="6" ry="6" fill="#E24A33"/>
+  <text x="100" y="139" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">STEP 1</text>
+  <text x="160" y="143" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="30" font-weight="bold" fill="#A8331C">导入  ·  Leading in</text>
+
+  <!-- ============================================================
+       L0：3 个活动节点串联（横向流程图）
+       L1：每节点下挂大图
+       L2：底部目标 banner
+  ============================================================ -->
+
+  <!-- ===== L0：3 个活动主干 横向流程 ===== -->
+  <!-- 活动 1 -->
+  <rect x="80" y="180" width="370" height="60" rx="30" ry="30" fill="#E24A33"/>
+  <circle cx="115" cy="210" r="22" fill="#FFFFFF"/>
+  <text x="115" y="218" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#E24A33" text-anchor="middle">1</text>
+  <text x="285" y="219" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">课前预习导学案</text>
+
+  <!-- 箭头 1→2 -->
+  <polygon points="465,210 485,200 485,220" fill="#A8331C"/>
+
+  <!-- 活动 2 -->
+  <rect x="495" y="180" width="290" height="60" rx="30" ry="30" fill="#E24A33"/>
+  <circle cx="530" cy="210" r="22" fill="#FFFFFF"/>
+  <text x="530" y="218" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#E24A33" text-anchor="middle">2</text>
+  <text x="670" y="219" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">招募小助手</text>
+
+  <polygon points="800,210 820,200 820,220" fill="#A8331C"/>
+
+  <!-- 活动 3 -->
+  <rect x="830" y="180" width="370" height="60" rx="30" ry="30" fill="#E24A33"/>
+  <circle cx="865" cy="210" r="22" fill="#FFFFFF"/>
+  <text x="865" y="218" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#E24A33" text-anchor="middle">3</text>
+  <text x="1035" y="219" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">健康食物分类</text>
+
+
+  <!-- ===== L1：3 张课件实拍图（活动节点下方）===== -->
+  <line x1="265" y1="240" x2="265" y2="280" stroke="#E24A33" stroke-width="2" opacity="0.4"/>
+  <line x1="640" y1="240" x2="640" y2="280" stroke="#E24A33" stroke-width="2" opacity="0.4"/>
+  <line x1="1015" y1="240" x2="1015" y2="280" stroke="#E24A33" stroke-width="2" opacity="0.4"/>
+
+  <!-- 图 1 -->
+  <rect x="80" y="280" width="370" height="220" fill="#FCE9C9" stroke="#E24A33" stroke-width="2"/>
+  <image href="../images/image_001.png" x="85" y="285" width="360" height="210"/>
+
+  <!-- 图 2 -->
+  <rect x="495" y="280" width="290" height="220" fill="#FCE9C9" stroke="#E24A33" stroke-width="2"/>
+  <image href="../images/image_002.png" x="500" y="285" width="280" height="210"/>
+
+  <!-- 图 3 -->
+  <rect x="830" y="280" width="370" height="220" fill="#FCE9C9" stroke="#E24A33" stroke-width="2"/>
+  <image href="../images/image_003.png" x="835" y="285" width="360" height="210"/>
+
+  <!-- 图下重点 chip -->
+  <rect x="155" y="515" width="220" height="32" rx="16" ry="16" fill="#FCE9C9" stroke="#E24A33" stroke-width="1.5"/>
+  <text x="265" y="536" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">思维导图 · 食物分类</text>
+
+  <rect x="540" y="515" width="200" height="32" rx="16" ry="16" fill="#FCE9C9" stroke="#E24A33" stroke-width="1.5"/>
+  <text x="640" y="536" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">AI 招募任务情境</text>
+
+  <rect x="905" y="515" width="220" height="32" rx="16" ry="16" fill="#FCE9C9" stroke="#E24A33" stroke-width="1.5"/>
+  <text x="1015" y="536" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="17" font-weight="bold" fill="#A8331C" text-anchor="middle">看图识别 · 健康/不健康</text>
+
+
+  <!-- ===== L2：底部教学目标 banner ===== -->
+  <rect x="60" y="572" width="1160" height="86" rx="14" ry="14" fill="#A8331C"/>
+  <rect x="60" y="572" width="1160" height="86" rx="14" ry="14" fill="none" stroke="#FFC84D" stroke-width="2.5" opacity="0.7"/>
+  <circle cx="105" cy="615" r="22" fill="#FFC84D"/>
+  <use data-icon="tabler-filled/bulb" x="85" y="595" width="40" height="40" fill="#A8331C"/>
+
+  <text x="160" y="608" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#FFC84D" letter-spacing="2">DESIGN INTENT</text>
+  <text x="160" y="640" font-family="&quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">激活已有  ·  任务驱动入境  ·  自然区分健康饮食</text>
+
+</svg>

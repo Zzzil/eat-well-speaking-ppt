@@ -1,0 +1,1 @@
+子环节 c 是精读第三、四段并复述。学生精读 Para 3 和 Para 4，填表后用句型支架进行小组复述。我提供两种句型支架：一是 Some people…You may…Because…We can/could…，二是 If you…You will…Because…Why not…？随后回答相关问题。设计意图是：学生自主运用定位信息和梳理逻辑的阅读策略，依托表格逻辑框架清晰复述，实现从 信息内化 到 口头输出 的进阶。
